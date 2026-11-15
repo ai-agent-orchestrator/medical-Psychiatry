@@ -8,3 +8,4 @@
 - 설계 먼저(R-035). 코드는 `research-filter-board`의 게이트 D1–D7 확정 후, 팩 규격(D1)에 맞춰 만든다.
 - push는 `claude/*` 브랜치에만 하고, 합치기는 PR로 한다(대표가 Merge). `main` 직접 push와 `--force`는 금지.
 - 새 아이디어는 `docs/ideas/P-0NN-<이름>.md`에 4칸(무엇 / 왜 / 어떻게 / 조심할 점)으로 쓰고, README 표에 한 줄 추가한다.
+- 재사용 부품은 `claude/module-<이름>` 브랜치에 모듈 하나씩 쌓는다(main 머지 안 함). 규칙과 목록: `docs/MODULES.md`.
