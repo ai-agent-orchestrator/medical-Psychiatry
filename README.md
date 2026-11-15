@@ -11,6 +11,9 @@
 ## 먼저 읽기
 `docs/DOMAIN_PACK_OVERVIEW.md`: 엔진에 어떻게 붙는지, 팩에 들어갈 칸, 원칙.
 
+- `docs/VALIDATED_INSTRUMENTS.md`: 근거 기준으로 쓸 전문가 검증 도구 후보(라이선스 확인 전).
+- `docs/REGULATORY_QUESTIONS.md`: 상용화 전에 반드시 확인할 규제·개인정보·책임 질문.
+
 ## 아이디어 목록
 | ID | 아이디어 | 상태 | 문서 |
 |---|---|---|---|

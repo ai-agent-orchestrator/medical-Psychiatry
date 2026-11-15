@@ -1,0 +1,7 @@
+# no patient data in git, ever
+data/
+*.real.*
+*.masked.*
+.runs/
+.env*
+__pycache__/
