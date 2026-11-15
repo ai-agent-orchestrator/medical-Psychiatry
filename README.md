@@ -19,6 +19,12 @@
 |---|---|---|---|
 | P-001 | 위험 신호 주목 가드(폭력·위협·자해 신호는 압축에서 지우지 않고 맨 위에 "확인 필요") | 초안 | `docs/ideas/P-001-risk-signal-guard.md` |
 | P-002 | 전문가 concept 팩(명시되지 않아도 경험 많은 의사가 떠올리는 개념) | 초안 | `docs/ideas/P-002-expert-concepts.md` |
+| P-003 | 투약·용량·기간 변화 타임라인 | 초안 | `docs/ideas/P-003-medication-timeline.md` |
+| P-004 | 회기 사이 변화 요약 | 초안 | `docs/ideas/P-004-session-delta.md` |
+| P-005 | 빠진 정보 → 다음 회기 확인 항목 | 초안 | `docs/ideas/P-005-missing-info-questions.md` |
+| P-006 | 누가 한 말인지 보존 | 초안 | `docs/ideas/P-006-speaker-attribution.md` |
+| P-007 | 경보 피로 조절 | 초안 | `docs/ideas/P-007-alert-fatigue.md` |
+| P-008 | 열람 통제와 감사 기록 | 초안 | `docs/ideas/P-008-access-audit.md` |
 
 ## 새 아이디어 쓰는 법
 `docs/ideas/P-0NN-<짧은 이름>.md`에 4칸만 쓴다: **무엇** / **왜**(현장 문제) / **어떻게**(엔진의 어느 부품에 붙나) / **조심할 점**(오탐·낙인·규제·보안). 그리고 위 표에 한 줄 추가한다.
