@@ -25,6 +25,7 @@
 | P-006 | 누가 한 말인지 보존 | 초안 | `docs/ideas/P-006-speaker-attribution.md` |
 | P-007 | 경보 피로 조절 | 초안 | `docs/ideas/P-007-alert-fatigue.md` |
 | P-008 | 열람 통제와 감사 기록 | 초안 | `docs/ideas/P-008-access-audit.md` |
+| P-009 | 진료 녹취 → 받아쓰기 → 요약 → 저장(로컬 STT 기본, 위험 신호 맨 위) | 초안 | `docs/ideas/P-009-session-recording.md` |
 
 ## 새 아이디어 쓰는 법
 `docs/ideas/P-0NN-<짧은 이름>.md`에 4칸만 쓴다: **무엇** / **왜**(현장 문제) / **어떻게**(엔진의 어느 부품에 붙나) / **조심할 점**(오탐·낙인·규제·보안). 그리고 위 표에 한 줄 추가한다.
