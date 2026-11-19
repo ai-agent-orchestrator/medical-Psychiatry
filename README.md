@@ -45,5 +45,7 @@
 
 ## Market positioning 및 전체 브랜치 문서
 
+- [비동기 비용설계 개발안](docs/ASYNC_COST_DESIGN.md): 자원별 동시성·6중 비용 게이트·멱등 적재·장애 복구·합성 평가.
+
 - [Market positioning](docs/MARKET_POSITIONING.md): 타깃 시장·실무 차별화·근거 경로 및 예외 검수 시연.
 - [모든 브랜치 통합 문서](docs/branch-snapshots/README.md): 각 원격 브랜치의 문서와 소스를 브랜치별 Markdown으로 보존.
