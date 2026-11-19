@@ -42,3 +42,8 @@
 `docs/ideas/P-0NN-<짧은 이름>.md`에 4칸만 쓴다: **무엇** / **왜**(현장 문제) / **어떻게**(엔진의 어느 부품에 붙나) / **조심할 점**(오탐·낙인·규제·보안). 그리고 위 표에 한 줄 추가한다.
 
 관련 결정(본 저장소 `my-google-research-w-filter`): R-031, R-033, R-035, R-036, R-037.
+
+## Market positioning 및 전체 브랜치 문서
+
+- [Market positioning](docs/MARKET_POSITIONING.md): 타깃 시장·실무 차별화·근거 경로 및 예외 검수 시연.
+- [모든 브랜치 통합 문서](docs/branch-snapshots/README.md): 각 원격 브랜치의 문서와 소스를 브랜치별 Markdown으로 보존.
