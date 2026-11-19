@@ -17,6 +17,14 @@
 - `docs/VALIDATED_INSTRUMENTS.md`: 근거 기준으로 쓸 전문가 검증 도구 후보(라이선스 확인 전).
 - `docs/REGULATORY_QUESTIONS.md`: 상용화 전에 반드시 확인할 규제·개인정보·책임 질문.
 
+## HITL GraphRAG 확장 설계
+
+[승인 기반 개발 설계서](docs/HITL_GRAPHRAG_DEVELOPMENT_PLAN.md) · 2026-11-19 · 확장 설계 후보
+
+자동 차팅, 문진 브리핑, 복약 불편 문의 접수, 경과·지침 검색, 교육 콘텐츠를 전문의 승인 흐름으로 연결한다. Neo4j 표준 개념 허브, LangGraph 중단·재개, `SimpleKGPipeline` 검수 전용 적재, 원문·버전·발송 통제와 12주 MVP 검증 계획을 담았다.
+
+기존 [개발 초안](docs/DEVELOPMENT_DRAFT.md)과 P-001~P-009의 원칙을 유지한다. 실제 환자 자료와 실행 코드는 없으며 D1–D7 확정 전 구현하지 않는다. 차트 확정과 환자 제공 승인은 분리한다.
+
 ## 아이디어 목록
 | ID | 아이디어 | 상태 | 문서 |
 |---|---|---|---|
