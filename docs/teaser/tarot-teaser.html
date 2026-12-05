@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karmic Resonance — From Within, Into Light</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Serif+KR:wght@300;400&display=swap');
+:root{color-scheme:dark;--gold:#c7ad79;--ink:#070910}*{box-sizing:border-box}body{margin:0;background:var(--ink);color:#f0eadf;font-family:'Cormorant Garamond','Noto Serif KR',serif}button,input{font:inherit}main{height:100svh;min-height:420px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 45%,#18212d 0%,#080a12 65%)}canvas{width:100%;height:100%;display:block}.vignette{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse,transparent 32%,#03050b9c 100%)}.grain{position:absolute;inset:0;pointer-events:none;opacity:.055;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' opacity='.7' filter='url(%23n)'/%3E%3C/svg%3E")}.frame{position:absolute;inset:24px;border:1px solid #b79d632b;pointer-events:none}.brand{position:absolute;left:48px;top:42px;letter-spacing:.27em;font-size:12px;color:var(--gold)}.edition{position:absolute;right:48px;top:42px;font-size:10px;letter-spacing:.18em;color:#a7a8ac}.copy{position:absolute;left:8%;right:8%;bottom:19%;text-align:center;pointer-events:none;opacity:0}.chapter{font-size:11px;letter-spacing:.4em;color:var(--gold);margin-bottom:14px}.copy h1{font-size:clamp(28px,4.4vw,66px);font-weight:300;letter-spacing:.035em;margin:0 0 14px}.copy p{font-family:'Noto Serif KR',serif;font-size:clamp(11px,1.2vw,15px);font-weight:300;letter-spacing:.12em;color:#c7c7cf;margin:0}.controls{position:absolute;bottom:42px;left:48px;right:48px;display:flex;align-items:center;gap:18px}button{color:#d5c6ab;border:1px solid #c7ad7950;background:#080b1390;border-radius:0;padding:8px 13px;cursor:pointer;font-size:12px;letter-spacing:.08em}button:hover{border-color:var(--gold);background:#25232a}button:focus-visible,input:focus-visible{outline:2px solid #ead7ad;outline-offset:5px}.time{font-size:12px;min-width:65px;font-variant-numeric:tabular-nums;color:#a5a5b1}input{flex:1;min-width:25px;accent-color:var(--gold);height:2px;cursor:pointer}.sound{white-space:nowrap}.intro{position:absolute;inset:0;display:grid;place-content:center;text-align:center;background:#07091088;backdrop-filter:blur(3px);transition:opacity .7s}.intro h2{font-size:clamp(36px,6vw,80px);font-weight:300;letter-spacing:.08em;margin:18px 0}.intro p{font-size:12px;letter-spacing:.2em;color:var(--gold);margin:0 0 30px}.intro button{justify-self:center;padding:14px 28px}.hidden{opacity:0;pointer-events:none}.note{font-size:10px!important;color:#9d9da9!important;letter-spacing:.08em!important;margin:18px 0 0!important}@media(max-width:600px){.frame{inset:12px}.brand{left:26px;top:30px;font-size:9px}.edition{right:26px;top:30px;font-size:8px}.controls{left:26px;right:26px;bottom:30px;gap:10px}.copy{bottom:23%}.time{font-size:10px;min-width:54px}button{font-size:10px;padding:8px}.sound{font-size:9px}}
+</style>
+</head>
+<body>
+<main aria-label="은둔자, 탑, 별로 이어지는 24초 타로 티저">
+<canvas id="scene" aria-hidden="true"></canvas><div class="vignette"></div><div class="grain"></div><div class="frame"></div>
+<div class="brand">KARMIC RESONANCE</div><div class="edition">A JOURNEY IN THREE CARDS</div>
+<div class="copy" id="copy" aria-live="polite"><div class="chapter" id="chapter"></div><h1 id="title"></h1><p id="subtitle"></p></div>
+<div class="controls"><button id="play" aria-label="재생">PLAY</button><span class="time" id="time">00:00 / 00:24</span><input id="seek" type="range" min="0" max="24" step="0.01" value="0" aria-label="재생 위치"><button id="sound" class="sound" aria-pressed="false">SOUND OFF</button><button id="full" aria-label="전체 화면">⛶</button></div>
+<div class="intro" id="intro"><p>IX · XVI · XVII</p><h2>Karmic Resonance</h2><p>고요에서 균열로, 균열에서 빛으로.</p><button id="start">BEGIN THE JOURNEY ↗</button><p class="note">24 SECOND TEASER · SOUND OPTIONAL</p></div>
+</main>
+<style>
+.crossroads{position:absolute;inset:85px 48px 100px;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;visibility:hidden;transform:translateY(18px);transition:opacity .7s,transform .7s,visibility .7s;background:radial-gradient(ellipse,#080c16ee 10%,#080c16b8 60%,transparent 80%)}
+.crossroads.visible{opacity:1;visibility:visible;transform:none}.crossroads .eyebrow{color:var(--gold);font-size:10px;letter-spacing:.35em;margin:0 0 10px}.crossroads h2{font-weight:300;font-size:clamp(25px,3.3vw,46px);margin:0;text-align:center}.crossroads .invitation{font-family:'Noto Serif KR',serif;font-size:12px;color:#b9b7c5;letter-spacing:.08em;margin:10px 0 24px}.card-fan{height:112px;width:250px;position:relative;flex-shrink:0;margin:0 auto 12px}.fan-card{position:absolute;left:96px;top:8px;width:58px;height:94px;transform-origin:50% 130%;border:1px solid #c9aa745e;border-radius:4px;background:linear-gradient(145deg,#242537,#101321);box-shadow:0 4px 14px #0008;display:grid;place-items:center;color:#d9c08e;transform:rotate(0);opacity:0}.fan-card:before{content:'';position:absolute;inset:5px;border:1px solid #c9aa7438;border-radius:2px}.fan-card:after{content:'✧';font-size:29px}.visible .fan-card{animation:deal .65s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i)*55ms)}@keyframes deal{from{opacity:0;transform:translateY(28px) rotate(-60deg)}to{opacity:1;transform:rotate(calc((var(--i) - 3)*13deg))}}
+.paths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;width:min(870px,100%)}.path{min-height:185px;position:relative;text-align:left;white-space:normal;padding:23px;border:1px solid #c7ad793d;background:linear-gradient(145deg,#1e1d2a9c,#0c111bb8);transition:transform .25s,border-color .25s,background .25s;opacity:0}.visible .path{animation:arrive .55s ease both;animation-delay:calc(.5s + var(--order)*.12s)}@keyframes arrive{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}.path:hover{transform:translateY(-5px)!important;border-color:#d0b782;background:#252433}.path[aria-pressed=true]{border-color:#ead1a0;background:#342d3e;box-shadow:0 0 28px #c7ad7918}.path .symbol{display:block;height:35px;color:#d2b779;font-size:26px}.path .path-label{display:block;font-size:23px;letter-spacing:.01em;color:#eee6d8;margin:12px 0 9px}.path .path-detail{display:block;font-family:'Noto Serif KR',serif;color:#b5b3c2;font-size:11px;line-height:1.8;letter-spacing:.025em}.path .arrow{position:absolute;right:20px;top:25px;color:#9c8e76;font-size:18px}.path.wayout{background:linear-gradient(140deg,#f3f0e9,#d9e0e8);border-color:#fff9}.path.wayout:hover,.path.wayout[aria-pressed=true]{background:linear-gradient(140deg,#fffdf7,#e3edf8);border-color:white;box-shadow:0 0 35px #dbeaff30}.path.wayout .path-label{color:#293343;font-size:20px;letter-spacing:.12em}.path.wayout .path-detail{color:#596575}.path.wayout .arrow{color:#657285}.door{display:block;width:22px;height:34px;border:1px solid #8d9aab;position:relative;background:linear-gradient(100deg,#fff,#c8d4e1);box-shadow:0 0 20px #fff8}.door:after{content:'';position:absolute;width:3px;height:3px;border-radius:100%;right:4px;top:17px;background:#8794a2}.selection-note{min-height:20px;margin:15px 0 0;color:#d3c3a6;font-family:'Noto Serif KR',serif;font-size:11px;letter-spacing:.04em;text-align:center}
+@media(max-width:600px){.crossroads{inset:70px 26px 85px}.card-fan{height:80px;transform:scale(.75);margin-bottom:0}.crossroads .invitation{font-size:10px;margin-bottom:15px}.paths{gap:8px}.path{padding:14px 10px;min-height:160px}.path .path-label{font-size:17px;line-height:1.5;margin-top:10px}.path.wayout .path-label{font-size:14px}.path .path-detail{font-size:9px}.path .arrow{right:10px;top:18px;font-size:13px}.crossroads .eyebrow{font-size:8px}.selection-note{font-size:10px}}@media(max-height:650px){.card-fan{height:55px;transform:scale(.55);margin-top:-30px;margin-bottom:10px}.path{min-height:140px;padding-top:14px}.crossroads .invitation{margin:7px 0 14px}.path .path-label{margin:7px 0}.crossroads h2{font-size:28px}}@media(prefers-reduced-motion:reduce){.visible .fan-card{animation:none;opacity:1;transform:rotate(calc((var(--i) - 3)*13deg))}.visible .path{animation:none;opacity:1}.crossroads{transition:none}}
+</style>
+<script>
+'use strict';
+const canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d'),D=16;
+let w=0,h=0,dpr=1,t=0,running=true,last=performance.now(),started=true,muted=true,audio,master,voices=[],impactDone=false;
+const $=id=>document.getElementById(id),clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),smooth=v=>{v=clamp(v);return v*v*(3-2*v)},mix=(a,b,v)=>a+(b-a)*v;
+const rand=n=>{const v=Math.sin(n*127.1+311.7)*43758.5453;return v-Math.floor(v)};
+function resize(){dpr=Math.min(devicePixelRatio||1,2);w=innerWidth;h=innerHeight;canvas.width=w*dpr;canvas.height=h*dpr;ctx.setTransform(dpr,0,0,dpr,0,0)}addEventListener('resize',resize);resize();
+function glow(x,y,r,color){const g=ctx.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,color);g.addColorStop(1,'transparent');ctx.fillStyle=g;ctx.fillRect(x-r,y-r,r*2,r*2)}
+function line(points,color,width=1){ctx.strokeStyle=color;ctx.lineWidth=width;ctx.beginPath();points.forEach((p,i)=>i?ctx.lineTo(...p):ctx.moveTo(...p));ctx.stroke()}
+function star(x,y,r,a=1){ctx.save();ctx.translate(x,y);ctx.globalAlpha*=a;ctx.fillStyle='#e9d5a4';ctx.beginPath();for(let i=0;i<16;i++){let ang=i*Math.PI/8-Math.PI/2,rr=i%2?r*.18:r;ctx.lineTo(Math.cos(ang)*rr,Math.sin(ang)*rr)}ctx.closePath();ctx.fill();ctx.restore()}
+function hermit(v){ctx.save();ctx.globalAlpha=v;const x=w*.5,y=h*.44,s=Math.min(w/1000,h/700);ctx.translate(x,y);ctx.scale(s,s);glow(0,15,260,'#59677b25');line([[-330,155],[-220,92],[-135,135],[-70,70],[45,146],[175,99],[330,160]],'#8190a03b');ctx.fillStyle='#10141e';ctx.beginPath();ctx.moveTo(-48,117);ctx.lineTo(-32,-30);ctx.quadraticCurveTo(-28,-97,8,-107);ctx.quadraticCurveTo(49,-90,37,-46);ctx.lineTo(60,117);ctx.closePath();ctx.fill();line([[-48,117],[-32,-30],[-22,-78],[8,-107],[37,-82],[37,-46],[60,117]],'#ada78c88',1.4);line([[-20,-60],[6,-77],[26,-58],[10,-25],[-20,-60]],'#c0b7a266');line([[30,-24],[67,-17],[84,-49]],'#a9a38c',2);line([[-21,0],[-68,29],[-71,121]],'#8e8b7b',2);const ly=-68+Math.sin(t*1.5)*2;glow(85,ly,110,'#d3ac5848');glow(85,ly,40,'#efd39166');ctx.strokeStyle='#d5be84';ctx.strokeRect(75,ly-12,20,28);line([[75,ly-12],[85,ly-24],[95,ly-12]],'#cdb67e');star(85,ly+2,8);ctx.restore()}
+function tower(v){ctx.save();ctx.globalAlpha=v;const s=Math.min(w/1000,h/700),collapse=smooth((t-10.4)/3.3),shake=Math.sin(t*73)*Math.exp(-Math.max(0,t-10.4)*3)*5*(t>10.4?1:0);ctx.translate(w*.5+shake,h*.43);ctx.scale(s,s);glow(0,-30,270,'#8f596d30');line([[-330,145],[-200,125],[-100,160],[0,100],[120,150],[300,126]],'#8c8fa341');for(let row=0;row<9;row++){for(let col=0;col<5;col++){let n=row*5+col,rx=(col-2)*25,ry=110-row*26,move=collapse*(.3+row/8);ctx.save();ctx.translate(rx+(rand(n)-.5)*move*380,ry+move*move*180);ctx.rotate((rand(n+100)-.5)*move*3);ctx.fillStyle=`rgba(${45+row*3},${43+row*2},${53+row*2},${1-collapse*.7})`;ctx.fillRect(-12,-12,24,25);ctx.strokeStyle='#bb9c7940';ctx.strokeRect(-12,-12,24,25);ctx.restore()}}ctx.globalAlpha*=1-collapse;line([[-63,-112],[-63,-143],[-38,-143],[-38,-123],[-12,-123],[-12,-143],[13,-143],[13,-123],[38,-123],[38,-143],[63,-143],[63,-112]],'#c2a789',2);ctx.fillStyle='#e7bb7360';ctx.fillRect(-10,-49,20,31);ctx.restore();if(t>=10.3&&t<11.1){let a=1-clamp((t-10.3)/.8);ctx.save();ctx.globalAlpha=a;glow(w*.5,h*.24,h*.35,'#bfbeeb70');line([[w*.59,0],[w*.51,h*.16],[w*.55,h*.16],[w*.49,h*.31],[w*.53,h*.28],[w*.5,h*.4]],'#f4e9ff',2.5);ctx.restore()}}
+function stars(v){ctx.save();ctx.globalAlpha=v;const appear=smooth((t-14)/3);for(let i=0;i<72;i++){let startX=w*.5+(rand(i+7)-.5)*w*.25,startY=h*.48+rand(i+3)*h*.15,x=mix(startX,rand(i+1)*w,appear),y=mix(startY,rand(i+90)*h*.61,appear);let a=(.3+.7*rand(i+88))*(.75+.25*Math.sin(t*.7+i));glow(x,y,5+rand(i)*9,'#a4b8df25');ctx.fillStyle=`rgba(206,216,244,${a})`;ctx.beginPath();ctx.arc(x,y,.6+rand(i+5)*1.1,0,Math.PI*2);ctx.fill()}glow(w*.5,h*.34,h*.3,'#87abd42a');star(w*.5,h*.31,Math.min(w,h)*.055,1);for(let i=0;i<7;i++){let a=i*Math.PI*2/7-.5;star(w*.5+Math.cos(a)*Math.min(w,h)*.2,h*.31+Math.sin(a)*Math.min(w,h)*.13,4+rand(i)*3,.65)}for(let i=0;i<10;i++){ctx.strokeStyle=`rgba(156,188,208,${.12-i*.009})`;ctx.lineWidth=1;ctx.beginPath();ctx.ellipse(w*.5,h*.57+i*3,25+i*19+Math.sin(t*.6+i)*3,2+i*1.4,0,0,Math.PI*2);ctx.stroke()}ctx.restore()}
+const chapters=[['IX / THE HERMIT','The light was always within.','가장 깊은 고요 속에서, 작은 빛을 발견한다.'],['XVI / THE TOWER','Let what was fall away.','빛이 닿자, 나를 가두던 세계가 무너진다.'],['XVII / THE STAR','From the ruins, we begin.','무너진 자리마다, 다시 별이 떠오른다.'],['KARMIC RESONANCE','Your story is still unfolding.','당신의 다음 장은, 이제 시작된다.']];let active=-1;
+function draw(){ctx.clearRect(0,0,w,h);for(let i=0;i<95;i++){let x=(rand(i)*w+Math.sin(t*.12+i)*8+w)%w,y=(rand(i+200)*h-t*(1+rand(i+400)*3)+h*5)%h;ctx.fillStyle=`rgba(205,193,166,${.07+rand(i)*.18})`;ctx.fillRect(x,y,1,1)}let hv=smooth(t/1.5)*(1-smooth((t-7)/2)),tv=smooth((t-7)/2)*(1-smooth((t-13.5)/2.3)),sv=smooth((t-13.8)/2)*(1-smooth((t-21)/2));hermit(hv);tower(tv);stars(sv);if(t>20){ctx.save();ctx.globalAlpha=smooth((t-20)/2)*.6;ctx.strokeStyle='#c7ad7960';ctx.beginPath();ctx.arc(w*.5,h*.35,Math.min(w,h)*.095,0,Math.PI*2);ctx.stroke();star(w*.5,h*.35,Math.min(w,h)*.035);ctx.restore()}let idx=t<7.8?0:t<14?1:t<20.5?2:3,begin=[0,7.8,14,20.5][idx],end=[7.8,14,20.5,25.5][idx],opacity=smooth((t-begin)/1.3)*(1-smooth((t-(end-1))/.9));if(idx!==active){active=idx;$('chapter').textContent=chapters[idx][0];$('title').textContent=chapters[idx][1];$('subtitle').textContent=chapters[idx][2]}$('copy').style.opacity=started?opacity:0;$('seek').value=t;$('time').textContent=`00:${String(Math.floor(t)).padStart(2,'0')} / 00:24`;if(audio){master.gain.setTargetAtTime(muted||!running?0:.17,audio.currentTime,.25);if(t>=10.3&&t<10.7&&!impactDone){impactDone=true;impact()}if(t<10)impactDone=false;voices.forEach((o,i)=>o.frequency.setTargetAtTime((t<10.4?[55,82.41,110]:t<14?[51.91,77.78,103.83]:[65.41,98,130.81])[i],audio.currentTime,1.2))}}
+function tick(now){if(running){t=Math.min(D,t+(now-last)/1000);if(t>=D){running=false;$('play').textContent='REPLAY';$('play').setAttribute('aria-label','다시 재생')}}last=now;draw();requestAnimationFrame(tick)}requestAnimationFrame(tick);
+function initAudio(){if(audio)return;const AC=window.AudioContext||window.webkitAudioContext;if(!AC){$('sound').textContent='AUDIO N/A';$('sound').disabled=true;return}audio=new AC();master=audio.createGain();master.gain.value=0;master.connect(audio.destination);[55,82.41,110].forEach((f,i)=>{let o=audio.createOscillator(),g=audio.createGain();o.type='sine';o.frequency.value=f;g.gain.value=[.5,.2,.12][i];o.connect(g).connect(master);o.start();voices.push(o)})}
+function impact(){let o=audio.createOscillator(),g=audio.createGain();o.frequency.setValueAtTime(100,audio.currentTime);o.frequency.exponentialRampToValueAtTime(26,audio.currentTime+1.8);g.gain.setValueAtTime(.7,audio.currentTime);g.gain.exponentialRampToValueAtTime(.001,audio.currentTime+2);o.connect(g).connect(master);o.start();o.stop(audio.currentTime+2)}
+function toggle(){if(!started){started=true;$('intro').classList.add('hidden')}if(t>=D)t=0;running=!running;last=performance.now();$('play').textContent=running?'PAUSE':'PLAY';$('play').setAttribute('aria-label',running?'일시 정지':'재생');if(audio)audio.resume().catch(()=>{})}
+$('start').onclick=toggle;$('play').onclick=toggle;$('seek').oninput=e=>{t=Number(e.target.value);if(!started){started=true;$('intro').classList.add('hidden')}impactDone=t>=10.3;draw()};$('sound').onclick=()=>{initAudio();if(!audio)return;audio.resume().catch(()=>{});muted=!muted;$('sound').textContent=muted?'SOUND OFF':'SOUND ON';$('sound').setAttribute('aria-pressed',String(!muted))};$('full').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.querySelector('main').requestFullscreen()}catch{}};document.addEventListener('keydown',e=>{if(e.code==='Space'&&!['INPUT','BUTTON'].includes(document.activeElement.tagName)){e.preventDefault();toggle()}});document.addEventListener('visibilitychange',()=>{if(document.hidden&&running)toggle()});
+// Compress the opening to three seconds while preserving the story's visual cues.
+const renderStory=draw;
+draw=function(){
+  const playhead=t;
+  t=playhead<3?playhead/3*7.8:playhead<7?7.8+(playhead-3)/4*6.2:playhead<12?14+(playhead-7)/5*6.5:20.5+(playhead-12)/4*3.5;
+  renderStory();
+  if(playhead<3){
+    const energy=1-smooth((playhead-1.8)/1.2),cx=w*.5,cy=h*.35;
+    ctx.save();ctx.globalAlpha=energy;
+    glow(cx,cy,Math.min(w,h)*(.24+.035*Math.sin(playhead*9)),'#d9b46f35');
+    for(let i=0;i<65;i++){
+      const angle=rand(i+610)*Math.PI*2+playhead*.12;
+      const travel=(rand(i+710)+playhead*(.45+rand(i+810)*.55))%1;
+      const radius=(1-travel)*Math.max(w,h)*.75;
+      const tail=15+travel*55;
+      line([[cx+Math.cos(angle)*radius,cy+Math.sin(angle)*radius*.65],[cx+Math.cos(angle)*(radius+tail),cy+Math.sin(angle)*(radius+tail)*.65]],`rgba(222,195,139,${.1+travel*.5})`,.6+travel);
+    }
+    ctx.strokeStyle='#dec48a55';ctx.lineWidth=1;
+    ctx.beginPath();ctx.ellipse(cx,cy,35+playhead*100,14+playhead*40,-playhead*.3,0,Math.PI*2);ctx.stroke();
+    ctx.restore();
+    $('copy').style.opacity=Math.max(Number($('copy').style.opacity),1-smooth((playhead-2.6)/.4));
+  }
+  t=playhead;
+  $('seek').value=playhead;
+  $('time').textContent=`00:${String(Math.floor(playhead)).padStart(2,'0')} / 00:16`;
+};
+$('intro').classList.add('hidden');
+$('intro').setAttribute('aria-hidden','true');
+$('play').textContent='PAUSE';
+$('play').setAttribute('aria-label','일시 정지');
+$('seek').max=D;
+document.querySelector('main').setAttribute('aria-label','은둔자, 탑, 별로 이어지는 16초 타로 티저');
+const ending=document.createElement('section');
+ending.className='crossroads';
+ending.setAttribute('aria-label','다음 이야기 선택');
+ending.setAttribute('aria-hidden','true');
+ending.inert=true;
+ending.innerHTML=`<div class="card-fan" aria-hidden="true">${Array.from({length:7},(_,i)=>`<span class="fan-card" style="--i:${i}"></span>`).join('')}</div>
+<p class="eyebrow">THREE DOORS · YOUR NEXT CHAPTER</p>
+<h2>Your story is still unfolding.</h2>
+<p class="invitation">지금, 당신은 어떤 문을 열고 싶나요?</p>
+<div class="paths" role="group" aria-label="세 가지 길">
+<button class="path" style="--order:0" data-route="tarot" aria-pressed="false"><span class="symbol" aria-hidden="true">✧</span><span class="arrow" aria-hidden="true">↗</span><span class="path-label">타로 보기</span><span class="path-detail">카드에 비친 나의 이야기.<br>다음 장을 펼쳐보세요.</span></button>
+<button class="path" style="--order:1" data-route="dilemma" aria-pressed="false"><span class="symbol" aria-hidden="true">☾</span><span class="arrow" aria-hidden="true">↗</span><span class="path-label">루미의 Dilemma</span><span class="path-detail">오늘의 고민, 일상의 갈림길.<br>루미와 함께 풀어보세요.</span></button>
+<button class="path wayout" style="--order:2" data-route="way-out" aria-pressed="false"><span class="door" aria-hidden="true"></span><span class="arrow" aria-hidden="true">↗</span><span class="path-label">WAY OUT</span><span class="path-detail">혼자 감당하기 버거운 날.<br>정신건강의학과 · 심리상담</span></button>
+</div><p class="selection-note" aria-live="polite"></p>`;
+document.querySelector('main').append(ending);
+// Set these URLs when the destination pages are available.
+const destinations={tarot:'https://ai-agent-orchestrator.github.io/karmic-resonance/tarot/',dilemma:'https://ai-agent-orchestrator.github.io/explore-your-little-universe/','way-out':'../../README.md#way-out'};
+const selectionText={tarot:'타로 보기 — 당신의 다음 카드를 선택했어요.',dilemma:'루미의 Dilemma — 오늘의 고민을 함께 풀어가요.','way-out':'WAY OUT — 전문가와 함께하는 문을 선택했어요.'};
+ending.querySelectorAll('[data-route]').forEach(button=>button.addEventListener('click',()=>{
+  const route=button.dataset.route;
+  ending.querySelectorAll('[data-route]').forEach(item=>item.setAttribute('aria-pressed',String(item===button)));
+  ending.querySelector('.selection-note').textContent=selectionText[route];
+  window.dispatchEvent(new CustomEvent('karmic:navigate',{detail:{route}}));
+  if(destinations[route])location.assign(destinations[route]);
+}));
+const renderWithEnding=draw;
+draw=function(){renderWithEnding();const visible=t>=14;ending.classList.toggle('visible',visible);ending.inert=!visible;ending.setAttribute('aria-hidden',String(!visible));if(visible)$('copy').style.opacity=0;};
+</script>
+</body>
+</html>

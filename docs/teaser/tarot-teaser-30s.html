@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Karmic Resonance · 30초 타로 필름</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#050815;color:#ead7b0;font-family:Georgia,'Malgun Gothic',serif;min-height:100svh;display:grid;place-items:center}main{width:100%;max-width:1600px}figure{margin:0;position:relative;aspect-ratio:16/9;background:#050815}video{display:block;width:100%;height:100%}.choices a{position:absolute;top:49.0278%;width:28.125%;height:30.2778%;border:2px solid transparent;border-radius:5px;color:transparent;text-decoration:none;overflow:hidden;font-size:0;transition:border-color .2s,box-shadow .2s}.choices a:hover,.choices a:focus-visible{border-color:#ffe6af;box-shadow:0 0 28px #f6cf7455;outline:none}.choices a:nth-child(1){left:5.9375%}.choices a:nth-child(2){left:35.9375%}.choices a:nth-child(3){left:65.9375%}.toolbar{display:flex;align-items:center;justify-content:center;gap:20px;padding:18px;font-size:12px;letter-spacing:.08em}button,.toolbar a{font:inherit;color:#ead7b0;background:#11182a;border:1px solid #c8a96f66;padding:9px 16px;text-decoration:none;cursor:pointer}.wayout{position:fixed;inset:0;background:#0c1326e8;backdrop-filter:blur(10px);display:grid;place-content:center;padding:35px;text-align:center}.wayout[hidden]{display:none}.wayout p{font-family:'Malgun Gothic',sans-serif;line-height:1.9;max-width:450px;color:#ced3df}.wayout h1{font-weight:400;color:#fff;letter-spacing:.15em}.wayout a{color:#e9cf9d}.wayout button{margin:15px auto}button:focus-visible,a:focus-visible{outline:2px solid #f0d8a6;outline-offset:4px}@media(prefers-reduced-motion:reduce){.choices a{transition:none}}
+</style></head>
+<body><main><figure><video id="film" src="Karmic-Resonance-30s.mp4" poster="poster.jpg" controls autoplay muted playsinline preload="auto" aria-label="원본 타로 여덟 장으로 이어지는 30초 Karmic Resonance 티저"></video>
+<nav class="choices" aria-label="다음 이야기 선택" hidden><a href="https://ai-agent-orchestrator.github.io/karmic-resonance/tarot/" aria-label="타로 보기">타로 보기</a><a href="https://ai-agent-orchestrator.github.io/explore-your-little-universe/" aria-label="루미의 Dilemma 일상해결 보기">루미의 Dilemma</a><a href="#way-out" id="door" aria-label="WAY OUT 정신과 심리상담 안내">WAY OUT</a></nav></figure><div class="toolbar"><button id="audio" aria-pressed="false">음악 켜기</button><button id="replay">처음부터 다시 보기</button><a href="Karmic-Resonance-30s.mp4" download>영상 저장</a></div></main>
+<section class="wayout" id="way-out" role="dialog" aria-modal="true" aria-labelledby="door-title" hidden><h1 id="door-title">WAY OUT</h1><p>혼자 감당하기 버거운 날.<br>정신건강의학과·심리상담으로 이어지는 흰색 문입니다.</p><p>현재는 상담 연결 화면의 시안이며,<br>실제 진료·상담 예약 연결은 준비 중입니다.</p><a href="https://github.com/ai-agent-orchestrator/medical-Psychiatry#way-out">프로젝트 보기 ↗</a><button id="close">다른 문 살펴보기</button></section>
+<script>
+const film=document.getElementById('film'),choices=document.querySelector('.choices'),audio=document.getElementById('audio'),dialog=document.getElementById('way-out');
+function sync(){choices.hidden=film.currentTime<26;audio.textContent=film.muted?'음악 켜기':'음악 끄기';audio.setAttribute('aria-pressed',String(!film.muted))}
+film.addEventListener('timeupdate',sync);film.addEventListener('seeked',sync);film.addEventListener('volumechange',sync);
+audio.onclick=()=>{film.muted=!film.muted;if(film.paused&&film.currentTime<30)film.play().catch(()=>{});sync()};
+document.getElementById('replay').onclick=()=>{film.currentTime=0;film.play().catch(()=>{});sync()};
+const main=document.querySelector('main');
+document.getElementById('door').onclick=e=>{e.preventDefault();film.pause();dialog.hidden=false;main.inert=true;document.getElementById('close').focus()};
+function closeDoor(){dialog.hidden=true;main.inert=false;document.getElementById('door').focus()}
+document.getElementById('close').onclick=closeDoor;
+document.addEventListener('keydown',e=>{if(!dialog.hidden){if(e.key==='Escape')closeDoor();if(e.key==='Tab'){const elements=dialog.querySelectorAll('a,button'),first=elements[0],last=elements[elements.length-1];if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}}});
+sync();
+</script></body></html>
