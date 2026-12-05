@@ -1,5 +1,26 @@
 # 정신과 도메인 팩: 아이디어 저장소 (비공개)
 
+<p align="center">
+  <img src="docs/teaser/tarot-teaser.gif" alt="Karmic Resonance 티저: 은둔자의 등불, 탑의 붕괴, 다시 떠오르는 별. 마지막에 타로 보기, 루미의 Dilemma, 흰색 문 WAY OUT으로 이어진다." width="960">
+</p>
+
+<p align="center"><em>Your story is still unfolding.</em><br>고요에서 균열로, 균열에서 빛으로.</p>
+
+<p align="center">
+  <a href="https://ai-agent-orchestrator.github.io/karmic-resonance/tarot/"><strong>✧ 타로 보기</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://ai-agent-orchestrator.github.io/explore-your-little-universe/"><strong>☾ 루미의 Dilemma · 일상해결 보기</strong></a>
+  &nbsp; · &nbsp;
+  <a href="#way-out"><strong>🚪 WAY OUT · 정신과·상담</strong></a>
+</p>
+
+[인터랙티브 티저 원본](docs/teaser/tarot-teaser.html) · 16초, 재생·탐색·선택형 사운드 지원. HTML 파일을 내려받아 브라우저에서 열면 마지막 세 선택지를 직접 고를 수 있다.
+
+<a id="way-out"></a>
+**WAY OUT — 흰색 문.** 정신건강의학과·심리상담으로 이어지는 진입 화면의 시안이다. 현재는 아래 도메인 팩의 설계와 연결되며, 실제 진료·상담 예약 연결은 준비 단계다.
+
+---
+
 리서치·법률과 같은 필터 엔진을 정신과에 쓰기 위한 **도메인 팩 아이디어를 차곡차곡 쌓는 곳**. 지금은 초안(draft idea)만 둔다. 코드는 설계 게이트(D1–D7, R-035)가 확정된 뒤에 만든다.
 
 ## 규칙
