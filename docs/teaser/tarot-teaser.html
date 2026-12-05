@@ -90,7 +90,7 @@ ending.innerHTML=`<div class="card-fan" aria-hidden="true">${Array.from({length:
 </div><p class="selection-note" aria-live="polite"></p>`;
 document.querySelector('main').append(ending);
 // Set these URLs when the destination pages are available.
-const destinations={tarot:'https://ai-agent-orchestrator.github.io/karmic-resonance/tarot/',dilemma:'https://ai-agent-orchestrator.github.io/explore-your-little-universe/','way-out':'https://github.com/ai-agent-orchestrator/medical-Psychiatry/blob/claude/readme-tarot-teaser/README.md#way-out'};
+const destinations={tarot:'https://ai-agent-orchestrator.github.io/karmic-resonance/tarot/',dilemma:'https://ai-agent-orchestrator.github.io/explore-your-little-universe/','way-out':'../../README.md#way-out'};
 const selectionText={tarot:'타로 보기 — 당신의 다음 카드를 선택했어요.',dilemma:'루미의 Dilemma — 오늘의 고민을 함께 풀어가요.','way-out':'WAY OUT — 전문가와 함께하는 문을 선택했어요.'};
 ending.querySelectorAll('[data-route]').forEach(button=>button.addEventListener('click',()=>{
   const route=button.dataset.route;
