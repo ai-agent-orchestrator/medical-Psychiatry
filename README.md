@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <a href="https://ai-agent-orchestrator.github.io/karmic-resonance/"><strong>✦ Enter Karmic Resonance ↗</strong></a>
+</p>
+
+<p align="center">
   <a href="docs/teaser/Karmic-Resonance-30s.mp4"><img src="docs/teaser/Karmic-Resonance-30s.gif" alt="Karmic Resonance" width="960"></a>
 </p>
 
