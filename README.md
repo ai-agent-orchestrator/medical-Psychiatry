@@ -10,6 +10,10 @@
   <a href="docs/teaser/Karmic-Resonance-30s.mp4"><img src="docs/teaser/Karmic-Resonance-30s.gif" alt="Karmic Resonance" width="960"></a>
 </p>
 
+
+<img width="440" height="440" alt="doctor-penguin-medicine" src="https://github.com/user-attachments/assets/a34df79d-d3b2-4cf6-951c-5a0590af0701" />
+
+
 <p align="center">
   <img src="docs/teaser/tarot-teaser.gif?v=2" alt="Karmic Resonance" width="960">
 </p>
