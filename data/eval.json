@@ -1,0 +1,98 @@
+[
+  {
+    "questionId": "Q01",
+    "query": "약 보관 방법을 확인할 때 어디를 살펴보나요?",
+    "category": "MED_GUIDE",
+    "expectedDocIds": [
+      "MG01"
+    ]
+  },
+  {
+    "questionId": "Q02",
+    "query": "복용 시간을 헷갈렸을 때 기록할 내용은 무엇인가요?",
+    "category": "MED_GUIDE",
+    "expectedDocIds": [
+      "MG02"
+    ]
+  },
+  {
+    "questionId": "Q03",
+    "query": "복용을 빠뜨렸을 때 문의 전 어떤 상황을 메모하나요?",
+    "category": "MED_GUIDE",
+    "expectedDocIds": [
+      "MG03"
+    ]
+  },
+  {
+    "questionId": "Q04",
+    "query": "약국이나 병원에 약 봉투 내용을 어떻게 문의하나요?",
+    "category": "MED_GUIDE",
+    "expectedDocIds": [
+      "MG04"
+    ]
+  },
+  {
+    "questionId": "Q05",
+    "query": "식사량이나 입맛 변화를 확인하는 문진은 어디에 있나요?",
+    "category": "INTAKE_ITEM",
+    "expectedDocIds": [
+      "IN01"
+    ]
+  },
+  {
+    "questionId": "Q06",
+    "query": "최근 수면과 잠드는 시간을 묻는 질문이 있나요?",
+    "category": "INTAKE_ITEM",
+    "expectedDocIds": [
+      "IN02"
+    ]
+  },
+  {
+    "questionId": "Q07",
+    "query": "기분과 스트레스에 대해 어떤 질문을 하나요?",
+    "category": "INTAKE_ITEM",
+    "expectedDocIds": [
+      "IN03"
+    ]
+  },
+  {
+    "questionId": "Q08",
+    "query": "출근이나 등교 같은 일상생활의 변화를 묻는 항목은 무엇인가요?",
+    "category": "INTAKE_ITEM",
+    "expectedDocIds": [
+      "IN04"
+    ]
+  },
+  {
+    "questionId": "Q09",
+    "query": "정신건강의학과 첫 방문 전에 무엇을 준비하나요?",
+    "category": "HEALTH_FAQ",
+    "expectedDocIds": [
+      "FQ01"
+    ]
+  },
+  {
+    "questionId": "Q10",
+    "query": "진료 전 일상 변화 기록을 어떤 순서로 정리하나요?",
+    "category": "HEALTH_FAQ",
+    "expectedDocIds": [
+      "FQ02"
+    ]
+  },
+  {
+    "questionId": "Q11",
+    "query": "부작용이 걱정될 때 어떤 내용을 정리해 질문하나요?",
+    "category": "HEALTH_FAQ",
+    "expectedDocIds": [
+      "FQ03"
+    ]
+  },
+  {
+    "questionId": "Q12",
+    "query": "지역 정신건강 상담기관의 이용 방법은 어디서 확인하나요?",
+    "category": "HEALTH_FAQ",
+    "expectedDocIds": [
+      "FQ04"
+    ]
+  }
+]

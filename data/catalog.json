@@ -1,0 +1,122 @@
+[
+  {
+    "docId": "MG01",
+    "category": "MED_GUIDE",
+    "title": "약 보관 안내",
+    "sourceType": "synthetic",
+    "sourceName": "Medical Codex 합성 문서",
+    "sourceVersion": "1",
+    "license": "CC0-1.0",
+    "file": "MG01.md"
+  },
+  {
+    "docId": "MG02",
+    "category": "MED_GUIDE",
+    "title": "복용 시간 기록",
+    "sourceType": "synthetic",
+    "sourceName": "Medical Codex 합성 문서",
+    "sourceVersion": "1",
+    "license": "CC0-1.0",
+    "file": "MG02.md"
+  },
+  {
+    "docId": "MG03",
+    "category": "MED_GUIDE",
+    "title": "복용을 빠뜨린 경우에 묻기",
+    "sourceType": "synthetic",
+    "sourceName": "Medical Codex 합성 문서",
+    "sourceVersion": "1",
+    "license": "CC0-1.0",
+    "file": "MG03.md"
+  },
+  {
+    "docId": "MG04",
+    "category": "MED_GUIDE",
+    "title": "약국이나 병원에 문의할 때",
+    "sourceType": "synthetic",
+    "sourceName": "Medical Codex 합성 문서",
+    "sourceVersion": "1",
+    "license": "CC0-1.0",
+    "file": "MG04.md"
+  },
+  {
+    "docId": "IN01",
+    "category": "INTAKE_ITEM",
+    "title": "식사와 체중 변화 문진",
+    "sourceType": "synthetic",
+    "sourceName": "Medical Codex 합성 문서",
+    "sourceVersion": "1",
+    "license": "CC0-1.0",
+    "file": "IN01.md"
+  },
+  {
+    "docId": "IN02",
+    "category": "INTAKE_ITEM",
+    "title": "수면에 관한 일반 문진 항목",
+    "sourceType": "synthetic",
+    "sourceName": "Medical Codex 합성 문서",
+    "sourceVersion": "1",
+    "license": "CC0-1.0",
+    "file": "IN02.md"
+  },
+  {
+    "docId": "IN03",
+    "category": "INTAKE_ITEM",
+    "title": "기분과 스트레스 문진",
+    "sourceType": "synthetic",
+    "sourceName": "Medical Codex 합성 문서",
+    "sourceVersion": "1",
+    "license": "CC0-1.0",
+    "file": "IN03.md"
+  },
+  {
+    "docId": "IN04",
+    "category": "INTAKE_ITEM",
+    "title": "일상생활에 관한 문진",
+    "sourceType": "synthetic",
+    "sourceName": "Medical Codex 합성 문서",
+    "sourceVersion": "1",
+    "license": "CC0-1.0",
+    "file": "IN04.md"
+  },
+  {
+    "docId": "FQ01",
+    "category": "HEALTH_FAQ",
+    "title": "정신건강의학과 첫 방문 준비",
+    "sourceType": "synthetic",
+    "sourceName": "Medical Codex 합성 문서",
+    "sourceVersion": "1",
+    "license": "CC0-1.0",
+    "file": "FQ01.md"
+  },
+  {
+    "docId": "FQ02",
+    "category": "HEALTH_FAQ",
+    "title": "진료 전 기록 정리",
+    "sourceType": "synthetic",
+    "sourceName": "Medical Codex 합성 문서",
+    "sourceVersion": "1",
+    "license": "CC0-1.0",
+    "file": "FQ02.md"
+  },
+  {
+    "docId": "FQ03",
+    "category": "HEALTH_FAQ",
+    "title": "약 부작용이 걱정될 때 묻는 법",
+    "sourceType": "synthetic",
+    "sourceName": "Medical Codex 합성 문서",
+    "sourceVersion": "1",
+    "license": "CC0-1.0",
+    "file": "FQ03.md"
+  },
+  {
+    "docId": "FQ04",
+    "category": "HEALTH_FAQ",
+    "title": "도움을 받을 곳 찾기",
+    "sourceType": "synthetic",
+    "sourceName": "Medical Codex 합성 문서",
+    "sourceVersion": "1",
+    "license": "CC0-1.0",
+    "file": "FQ04.md"
+  }
+]
